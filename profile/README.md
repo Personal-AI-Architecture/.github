@@ -9,7 +9,7 @@ PAA separates a personal AI system into four isolated components—**Your Memory
 | Resource | What it is |
 | --- | --- |
 | [the-architecture](https://github.com/Personal-AI-Architecture/the-architecture) | Specification `v1.1`, architecture specs, OpenAPI/JSON Schema contracts, conformance suite, and [Blueprint Roadmap](https://github.com/Personal-AI-Architecture/the-architecture/blob/main/ROADMAP.md) |
-| [ts-architecture-template](https://github.com/Personal-AI-Architecture/ts-architecture-template) | Active TypeScript reference starter with `AGENT.md`, 5-step coding-agent prompts, and conformance checks (earlier v1.0 starters also available in [Python](https://github.com/Personal-AI-Architecture/python-architecture-template), [Go](https://github.com/Personal-AI-Architecture/go-architecture-template), [Rust](https://github.com/Personal-AI-Architecture/rust-architecture-template), and [Java](https://github.com/Personal-AI-Architecture/java-architecture-template)) |
+| [ts-architecture-template](https://github.com/Personal-AI-Architecture/ts-architecture-template) | Active TypeScript reference starter with `AGENT.md`, 5-step coding-agent prompts, and conformance checks |
 | [chat-with-my-docs-example](https://github.com/Personal-AI-Architecture/chat-with-my-docs-example) | End-to-end worked example built on the TypeScript starter |
 | [paa-conformance-validator](https://github.com/Personal-AI-Architecture/paa-conformance-validator) | Language-neutral contract and conformance validator |
 | [open-standards-research](https://github.com/Personal-AI-Architecture/open-standards-research) | Neutral 94-entry catalog evaluating open protocols and frameworks for user-owned AI |
